@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pyd
+*.pdb
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Qt Designer / PyQt
+*.ui~   # backups do Qt Designer
+*.qrc~
+*.rcc
+
+# Docker
+docker-compose.override.yml
+
+# Downloads
+downloads/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace

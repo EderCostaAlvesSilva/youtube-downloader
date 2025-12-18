@@ -1,0 +1,6 @@
+yt_dlp
+moviepy
+pyqt6
+pyqt6-tools
+qt-material
+pyinstaller
